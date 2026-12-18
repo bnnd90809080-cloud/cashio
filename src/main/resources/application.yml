@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cashio
+    username: cashio
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+cashio:
+  admin-email: bnnd90809080@gmail.com
+  admin-password: ${CASHIO_ADMIN_INITIAL_PASSWORD}
