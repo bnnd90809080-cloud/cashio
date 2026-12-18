@@ -4,6 +4,7 @@ import com.cashio.user.AppUser;
 import com.cashio.user.AppUserRepository;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.*;
+import org.springframework.security.authentication.DisabledException;
 import org.springframework.stereotype.Service;
 import java.util.List;
 
