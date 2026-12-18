@@ -1,12 +1,11 @@
 server:
-  port: 8080
+  port: ${PORT:8080}
 
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/cashio
-    username: cashio
+    url: jdbc:postgresql://dpg-dcild5gu01pc73d9hlf0-a:5432/cashio_db_ywlh
+    username: cashio_db_ywlh_user
     password: ${DB_PASSWORD}
-
   jpa:
     hibernate:
       ddl-auto: validate
@@ -14,4 +13,4 @@ spring:
 
 cashio:
   admin-email: bnnd90809080@gmail.com
-  admin-password: ${CASHIO_ADMIN_INITIAL_PASSWORD}
+  admin-initial-password: ${CASHIO_ADMIN_INITIAL_PASSWORD}
